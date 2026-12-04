@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "migma",
+  "version": "0.3.0",
+  "description": "Design on-brand emails, send campaigns and transactional email, and wire Migma into your app from GitHub Copilot. Connects to Migma's hosted MCP server through browser OAuth; sends made through it wait for your approval on migma.ai.",
+  "author": {
+    "name": "Migma",
+    "email": "support@migma.ai",
+    "url": "https://migma.ai"
+  },
+  "homepage": "https://migma.ai",
+  "repository": "https://github.com/MigmaAI/migma-skills",
+  "license": "MIT",
+  "keywords": [
+    "migma",
+    "email",
+    "email-marketing",
+    "transactional-email",
+    "campaigns",
+    "deliverability",
+    "mcp",
+    "oauth"
+  ]
+}

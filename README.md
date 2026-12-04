@@ -113,6 +113,16 @@ Keep live sends, schedules, audience changes, and publishing behind explicit app
 
 Runtime guidance: `skills/migma/SKILL.md` and `skills/migma/references/grok-bot.md`. Human tutorial: [Connect Migma to Grok Bot](https://docs.migma.ai/grok).
 
+### GitHub Copilot
+
+```bash
+copilot plugin install migma@awesome-copilot
+```
+
+If the Awesome Copilot marketplace is not added yet, run `copilot plugin marketplace add github/awesome-copilot` first.
+
+The plugin bundles the Migma skills and connects to `https://migma.ai/mcp` through browser OAuth. It stores no API key. Sends and schedules made through the MCP server return an approval link; nothing goes out until you approve it on migma.ai.
+
 ### Claude
 
 ```bash
@@ -145,8 +155,8 @@ npx skills add . --list
 
 ## Repository Structure
 
-- `.codex-plugin/`, `.cursor-plugin/`, `.claude-plugin/` - plugin manifests
-- `mcp.json`, `.mcp.json` - hosted Migma MCP definitions for compatible plugin hosts
+- `plugin.json`, `mcp.json` - [Agent Plugins](https://agent-plugins.org) manifest and hosted Migma MCP server (GitHub Copilot)
+- `.codex-plugin/`, `.cursor-plugin/`, `.claude-plugin/` - plugin manifests for those hosts; the Claude and Cursor manifests declare the hosted MCP server inline
 - `.agents/plugins/marketplace.json` - Codex marketplace entry
 - `install-cli.sh` - installs the public `@migma/cli` npm package
 - `install.sh` - installs the bundled Migma skills from a complete checkout

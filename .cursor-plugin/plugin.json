@@ -2,7 +2,7 @@
   "name": "migma",
   "displayName": "Migma",
   "description": "Run your entire email marketing from Cursor and Grok Bot. Migma designs on-brand campaigns, sends when you approve, and gets better with every send.",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "author": {
     "name": "Migma",
     "email": "support@migma.ai"
@@ -12,7 +12,11 @@
   "license": "MIT",
   "logo": "assets/logo-square.svg",
   "skills": "./skills/",
-  "mcpServers": "./mcp.json",
+  "mcpServers": {
+    "migma": {
+      "url": "https://migma.ai/mcp"
+    }
+  },
   "keywords": [
     "migma",
     "email",
