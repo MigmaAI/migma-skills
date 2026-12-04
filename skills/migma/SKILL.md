@@ -1,17 +1,6 @@
 ---
 name: migma
 description: "Design branded emails, favorite liked emails for future style, send campaigns to an audience, and read campaign stats with Migma. Prefer hosted MCP OAuth at https://migma.ai/mcp."
-metadata:
-  openclaw:
-    requires:
-      bins:
-        - migma
-    emoji: "\u2709"
-    homepage: https://migma.ai
-    install:
-      - kind: node
-        package: "@migma/cli"
-        bins: [migma]
 ---
 
 # Migma
@@ -51,7 +40,7 @@ Examples of the voice, adapted to real state:
 
 - Missing brand: "What's your website?"
 - Missing references, when useful: "Got an email you like?"
-- Draft ready: "Done. [Open email](<returned appUrl>)." Replace the placeholder with the actual tool URL.
+- Draft ready: "Done. Open email.", with "Open email" linked to the returned appUrl.
 - Saved reference: "Saved. I'll use this style next time."
 - Edit still running: "Still updating it." Include its returned canvas link when available; do not claim completion.
 - Blocked: "Couldn't save it: [brief reason]." Use the actual error, in plain words.
