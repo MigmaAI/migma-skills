@@ -176,7 +176,7 @@ migma campaigns stats <campaignId> --json
 migma campaigns logs <campaignId> --status opened --limit 50 --json
 ```
 
-`--status` for logs: `delivered`, `opened`, `clicked`, `bounced`, or `complained` (not `spam_report`).
+`--status` for logs: `sent`, `delivered`, `opened`, `clicked`, `bounced`, `complained`, `suppressed`, `queued`, or `retrying` (inbox asked to try again later; rows read `sent`). `--provider` narrows to one inbox: `gmail`, `outlook`, `yahoo`, `apple`, or `other`. Campaigns sent through the customer's own Resend, SendGrid or Mailgun before 25 September 2026 refuse `--provider` and `retrying`; run without them. Needs CLI 1.7.0 or later.
 
 ### Audience / validate / export
 
