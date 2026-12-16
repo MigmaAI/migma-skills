@@ -6,6 +6,7 @@ Official installable Migma skills and plugin for AI coding agents.
 
 - `setup` - audit an existing app, create or reuse Migma emails, and wire backend sends safely.
 - `migma` - create, edit, test, send, campaign, validate, and export Migma emails through the CLI.
+- `migma-flows` - draft a signup form and welcome flow, interpret a flow screenshot, or review a Klaviyo migration with the available MCP tools.
 - `migma-public-api` - choose and use the REST API, SDK, CLI, or MCP server from app code.
 
 ## Install
@@ -49,6 +50,7 @@ Install one skill:
 ```bash
 npx skills add MigmaAI/migma-skills --skill setup
 npx skills add MigmaAI/migma-skills --skill migma
+npx skills add MigmaAI/migma-skills --skill migma-flows
 npx skills add MigmaAI/migma-skills --skill migma-public-api
 ```
 
@@ -146,6 +148,7 @@ After install, try one task:
 - "Set up Migma in this app."
 - "Create a transactional email with Migma."
 - "Wire this selected Migma email into my backend."
+- "Use this screenshot to draft a welcome flow for confirmed signups. Leave it off."
 
 For a local checkout:
 
@@ -163,6 +166,7 @@ npx skills add . --list
 - `setup.sh` - runs the bundled CLI and skill installers
 - `skills/setup/` - app setup workflow
 - `skills/migma/` - daily Migma CLI workflow
+- `skills/migma-flows/` - signup forms, automation drafts, screenshots and migrations
 - `skills/migma-public-api/` - REST, SDK, CLI, and MCP guidance
 - `assets/` - plugin artwork
 
